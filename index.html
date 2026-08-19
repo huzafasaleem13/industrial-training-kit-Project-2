@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Verto Studio - Interior Workspace Design</title>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top verto-nav">
+      <div class="container">
+        <a class="navbar-brand verto-brand" href="#">Verto Studio</a>
+        <button
+          class="navbar-toggler d-lg-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#vertoNav"
+          aria-controls="vertoNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="verto-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="vertoNav">
+          <ul class="navbar-nav ms-auto verto-nav-link mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a href="#home" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="#services" class="nav-link">Services</a>
+            </li>
+            <li class="nav-item">
+              <a href="#portfolio" class="nav-link">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a href="#about" class="nav-link">About</a>
+            </li>
+            <li class="nav-item">
+              <a href="#contact" class="nav-link">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link verto-cta-link">Start a Project</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section id="home" class="verto-hero">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-12 col-lg-7">
+            <p class="verto-eyebrow">Interior Design Studio, Est. 2018</p>
+            <h1 class="verto-hero-title">
+              Workspaces that hold their shape under real life.
+            </h1>
+            <p class="verto-hero-sub">
+              We design offices and studios that stay calm, functional, and
+              genuinely liveable — from the first sketch to the last shelf
+              placed.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 verto-hero-actions">
+              <a href="#contact" class="btn verto-btn-primary"
+                >Book a Consultation</a
+              >
+              <a href="#portfolio" class="btn verto-btn-ghost">View Our Work</a>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-5">
+            <div class="verto-hero-media">
+              <img
+                src="./assets/hero-image.jpg"
+                alt="Bright minimal workspace with wooden desk and plants"
+                class="img-fluid verto-hero-img"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="services" class="verto-services">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-12 col-lg-7">
+            <p class="verto-eyebrow">What We Do</p>
+            <h2 class="verto-section-title">
+              Design that adapts to how you actually work
+            </h2>
+            <p class="verto-section-sub">
+              Every space starts as a set of real constraints — light, noise,
+              budget, headcount. We turn those into rooms people want to be in.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4 verto-service-grid">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="verto-service-card">
+              <div class="verto-service-icon" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                >
+                  <rect x="3" y="4" width="18" height="14" rx="2" />
+                  <path d="M3 9h18" />
+                </svg>
+              </div>
+              <h3 class="verto-service-title">Workspace Planning</h3>
+              <p class="verto-service-text">
+                Layout strategy for offices and studios — desk density,
+                circulation, quiet zones, and how teams actually move through a
+                day.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="verto-service-card">
+              <div class="verto-service-icon" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                >
+                  <path d="M4 21V9l8-6 8 6v12" />
+                  <path d="M9 21v-6h6v6" />
+                </svg>
+              </div>
+              <h3 class="verto-service-title">Interior Architecture</h3>
+              <p class="verto-service-text">
+                Structural and material decisions — partitions, lighting plans,
+                finishes — built to last through years of daily use.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="verto-service-card">
+              <div class="verto-service-icon" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                >
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 3" />
+                </svg>
+              </div>
+              <h3 class="verto-service-title">Furniture Curation</h3>
+              <p class="verto-service-text">
+                Sourcing pieces that hold up physically and visually — durable,
+                repairable, and consistent with the space's material language.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="verto-service-card">
+              <div class="verto-service-icon" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                >
+                  <path d="M3 12h4l3 8 4-16 3 8h4" />
+                </svg>
+              </div>
+              <h3 class="verto-service-title">Acoustic & Lighting</h3>
+              <p class="verto-service-text">
+                Sound and light treated as design material, not an afterthought
+                — calibrated per room, not applied uniformly.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="verto-service-card">
+              <div class="verto-service-icon" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                >
+                  <path d="M12 3v18M3 12h18" />
+                </svg>
+              </div>
+              <h3 class="verto-service-title">Renovation Consulting</h3>
+              <p class="verto-service-text">
+                Phased plans for spaces that need to keep operating during the
+                work — sequencing, temporary layouts, minimal disruption.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="verto-service-card">
+              <div class="verto-service-icon" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                >
+                  <path d="M4 4h16v16H4z" />
+                  <path d="M4 10h16M10 10v10" />
+                </svg>
+              </div>
+              <h3 class="verto-service-title">Ongoing Maintenance</h3>
+              <p class="verto-service-text">
+                Seasonal check-ins and adjustments as teams grow or needs shift
+                — the space evolves instead of degrading.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="verto-portfolio">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-12 col-lg-7">
+            <p class="verto-eyebrow">Selected Work</p>
+            <h2 class="verto-section-title">
+              Rooms we've shaped, from brief to build-out
+            </h2>
+            <p class="verto-section-sub">
+              A cross-section of studios, offices, and shared spaces — each one
+              solving a different constraint.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-3 g-md-4 verto-portfolio-grid">
+          <div class="col-12 col-sm-6 col-lg-4">
+            <a href="#" class="verto-portfolio-item">
+              <img
+                src="./assets/portfolio1.jpg"
+                alt="Open-plan office with wooden desks and hanging plants"
+                class="img-fluid"
+              />
+              <div class="verto-portfolio-overlay">
+                <span class="verto-portfolio-tag">Office</span>
+                <h3 class="verto-portfolio-name">Alder & Finch Studio</h3>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <a href="#" class="verto-portfolio-item">
+              <img
+                src="./assets/portfolio2.jpg"
+                alt="Minimal meeting room with round table and natural light"
+                class="img-fluid"
+              />
+              <div class="verto-portfolio-overlay">
+                <span class="verto-portfolio-tag">Meeting Space</span>
+                <h3 class="verto-portfolio-name">Northbank Collective</h3>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <a href="#" class="verto-portfolio-item">
+              <img
+                src="./assets/portfolio3.jpg"
+                alt="Cozy home office nook with bookshelf and desk lamp"
+                class="img-fluid"
+              />
+              <div class="verto-portfolio-overlay">
+                <span class="verto-portfolio-tag">Home Office</span>
+                <h3 class="verto-portfolio-name">Marlowe Residence</h3>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <a href="#" class="verto-portfolio-item">
+              <img
+                src="./assets/portfolio4.jpg"
+                alt="Shared coworking lounge with modular seating"
+                class="img-fluid"
+              />
+              <div class="verto-portfolio-overlay">
+                <span class="verto-portfolio-tag">Coworking</span>
+                <h3 class="verto-portfolio-name">Fernway Commons</h3>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <a href="#" class="verto-portfolio-item">
+              <img
+                src="./assets/portfolio5.jpg"
+                alt="Quiet reading corner with armchair and bookshelves"
+                class="img-fluid"
+              />
+              <div class="verto-portfolio-overlay">
+                <span class="verto-portfolio-tag">Reading Room</span>
+                <h3 class="verto-portfolio-name">Hollis Library Wing</h3>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <a href="#" class="verto-portfolio-item">
+              <img
+                src="./assets/portfolio6.jpg"
+                alt="Creative studio with large windows and worktable"
+                class="img-fluid"
+              />
+              <div class="verto-portfolio-overlay">
+                <span class="verto-portfolio-tag">Studio</span>
+                <h3 class="verto-portfolio-name">Ridgeline Makers</h3>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="verto-about">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-12 col-lg-6">
+            <div class="verto-about-media">
+              <img
+                src="./assets/about-img1.jpg"
+                alt="Designer reviewing floor plans and material samples"
+                class="img-fluid verto-about-img"
+              />
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <p class="verto-eyebrow">How We Work</p>
+            <h2 class="verto-section-title">
+              A process build on constraints, not moodboards
+            </h2>
+            <p class="verto-about-text">
+              We start with how a space is actually used — foot traffic, noise
+              tolerance, the number of people who'll share it on a Tuesday
+              afternoon. Aesthetic choices come after, shaped by those answers
+              rather than imposed on top of them.
+            </p>
+            <p class="verto-about-text">
+              Every project moves through four phases: site assessment, spatial
+              planning, material and furniture selection, then a phased
+              installation that keeps disruption to a minimum.
+            </p>
+            <div class="row g-4 verto-stats-row">
+              <div class="col-6 col-sm-3">
+                <div class="verto-stat">
+                  <span class="verto-stat-number">120+</span>
+                  <span class="verto-stat-label">Projects Delivered</span>
+                </div>
+              </div>
+
+              <div class="col-6 col-sm-3">
+                <div class="verto-stat">
+                  <span class="verto-stat-number">8+</span>
+                  <span class="verto-stat-label">Years Practicing</span>
+                </div>
+              </div>
+
+              <div class="col-6 col-sm-3">
+                <div class="verto-stat">
+                  <span class="verto-stat-number">40+</span>
+                  <span class="verto-stat-label">Studio Partners</span>
+                </div>
+              </div>
+
+              <div class="col-6 col-sm-3">
+                <div class="verto-stat">
+                  <span class="verto-stat-number">96%</span>
+                  <span class="verto-stat-label">Repeat Clients</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="verto-contact">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-12 col-lg-7">
+            <p class="verto-eyebrow">Get in Touch</p>
+            <h2 class="verto-section-title">
+              Tell us about the space you're working with
+            </h2>
+            <p class="verto-section-sub">
+              A few details up front saves a lot of back-and-forth later. We
+              reply within two business days.
+            </p>
+          </div>
+        </div>
+
+        <div class="row justify-content-center verto-contact-row">
+          <div class="col-12 col-lg-8">
+            <form action="" class="verto-contact-form" novalidate>
+              <div class="row g-3">
+                <div class="col-12 col-sm-6">
+                  <label for="fullname" class="verto-label">Full Name</label>
+                  <input
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    class="form-control verto-input"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="col-12 col-sm-6">
+                  <label for="fullname" class="verto-label"
+                    >Email Address</label
+                  >
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form-control verto-input"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+
+                <div class="col-12 col-sm-6">
+                  <label for="phone" class="verto-label"
+                    >Phone <span class="verto-optional">(optional)</span></label
+                  >
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    class="form-control verto-input"
+                    autocomplete="tel"
+                  />
+                </div>
+
+                <div class="col-12 col-sm-6">
+                  <label for="projectType" class="verto-label"
+                    >Project Type</label
+                  >
+                  <select
+                    name="projectType"
+                    id="projectType"
+                    class="form-select verto-input"
+                    required
+                  >
+                    <option value="" selected disabled>Choose one</option>
+                    <option value="office">Office</option>
+                    <option value="home-office">Home Office</option>
+                    <option value="coworking">Coworking Space</option>
+                    <option value="studio">Studio</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+
+                <div class="col-12">
+                  <label for="message" class="verto-label"
+                    >Project Details</label
+                  >
+                  <input
+                    type="message"
+                    name="message"
+                    class="form-control verto-input"
+                    rows="5"
+                    placeholder="Square footage, timeline, current challenges - whatever's useful. "
+                    required
+                  />
+                </div>
+
+                <div class="col-12">
+                  <div class="form-check verto-checkbox">
+                    <input
+                      type="checkbox"
+                      name="consent"
+                      id="consent"
+                      class="form-check-input"
+                      required
+                    />
+                    <label
+                      for="consent"
+                      class="form-check-label verto-checkbox-label"
+                    >
+                      I agree to be contacted about my inquiry.
+                    </label>
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <button
+                    type="submit"
+                    class="btn verto-btn-primary verto-submit-btn"
+                  >
+                    Send Inquiry
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="verto-footer">
+      <div class="container">
+        <div class="row gy-4 verto-footer-top">
+          <div class="col-12 col-md-4">
+            <span class="verto-brand verto-footer-brand">Verto Studio</span>
+            <p class="verto-footer-blurb">
+              Interior workspace design for teams and studios that plan to
+              actually live in the room they build.
+            </p>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h4 class="verto-footer-heading">Studio</h4>
+            <ul class="verto-footer-links">
+              <li><a href="#services">Services</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+              <li><a href="#about">Process</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h4 class="verto-footer-heading">Company</h4>
+            <ul class="verto-footer-links">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h4 class="verto-footer-heading">Legal</h4>
+            <ul class="verto-footer-links">
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h4 class="verto-footer-heading">Connect</h4>
+            <ul class="verto-footer-links">
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">LinkedIn</a></li>
+              <li><a href="#">Pinterest</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="verto-footer-bottom">
+          <p class="verto-footer-text mb-0">
+            © 2026 Verto Studio. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
